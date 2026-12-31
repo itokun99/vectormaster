@@ -1,0 +1,12 @@
+[package]
+name = "vm-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "vm"
+path = "src/main.rs"
+
+[dependencies]
+vm-core = { path = "../vm-core" }
+clap = { version = "4", features = ["derive"] }
